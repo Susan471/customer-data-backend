@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <title>View Employees</title>
+    <link rel="stylesheet" href="view.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+
+</head>
+<body>
+<div id="msgBox">
+    <strong id="msgTitle"></strong><br>
+    <p id="msgDetails">Employee data deleted</p>
+</div>
+
+<div class="table-container">
+    <fieldset>
+        <div id="Table_header_section">
+            <h2>Employees</h2>
+            <a href="AddEmployeeData.html">
+                <button id="addBtn" type="button">Add</button>
+            </a>
+        </div>
+
+        <table id="empTable" border="1">
+            <tr>
+                <th>Employee Code</th>
+                <th>Employee Name</th>
+                <th>Employee Phoneno</th>
+                <th>Employee Email</th>
+                <th>Action</th>
+            </tr>
+        </table>
+    </fieldset>
+</div>
+
+
+</body>
+<script src="view.js"></script>
+<script src="msgBox.js"></script>
+</html>
